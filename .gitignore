@@ -1,0 +1,37 @@
+## Misc
+.DS_Store
+.editorconfig
+
+## Godot 4+ specific ignores
+.godot/
+/android/
+
+## Csharp gitignore
+
+# User-specific files
+*.suo
+*.user
+*.sln.docstates
+*.userprefs
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio (>=2015) project-specific, machine local files
+.vs/
+.vscode/
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# General files to ignore
+*~
+*.bak
+*.log
+*.tmp
+
+
